@@ -2659,9 +2659,9 @@ checksum = "cec46f711611ccc34f2e73b2c8a1ae785dc993c84467a374c7f9f70cc30acfb5"
 
 [[package]]
 name = "sirocco"
-version = "0.4.2"
+version = "0.4.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "444375b554f6d8b8ab1cdd0df013dc5840b74027c33247e5b89e5c2fb3a0c7b2"
+checksum = "fe0bb60b4d32f2b470fe03345e9595395ea33f6ae1e41d2b2d83a8d7efe03fab"
 dependencies = [
  "adler32furious",
  "crc32fast",
